@@ -1,0 +1,14 @@
+package com.example.data
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "products")
+data class Product(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val name: String,
+    val currentQuantity: Int,
+    val purchasePrice: Double,
+    val sellingPrice: Double,
+    val lowStockAlertThreshold: Int = 5
+)

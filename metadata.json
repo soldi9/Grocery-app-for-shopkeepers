@@ -1,0 +1,6 @@
+{
+  "name": "Grocery Shop",
+  "description": "An offline-first Grocery Shop Management App styled with a premium High Density Material 3 design to track stock, daily sales, purchases, and view dynamic financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
